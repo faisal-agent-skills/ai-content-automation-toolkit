@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-content-automation-toolkit"
+version = "0.1.0"
+description = "Generate product descriptions, captions, SEO outlines, WhatsApp replies and invoice reminders with AI or offline templates."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["ai", "content-generator", "automation", "small-business", "seo", "whatsapp"]
+
+[project.scripts]
+ai-content-toolkit = "ai_content_toolkit.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["ai_content_toolkit*"]
