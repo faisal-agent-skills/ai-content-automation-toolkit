@@ -13,7 +13,7 @@ A free, beginner-friendly **Python AI content generator** for freelancers and sm
 ## Quick start
 
 ```bash
-git clone https://github.com/akramfaisal969-gif/ai-content-automation-toolkit.git
+git clone https://github.com/faisal-agent-skills/ai-content-automation-toolkit.git
 cd ai-content-automation-toolkit
 
 # Offline mode (no API key needed)
